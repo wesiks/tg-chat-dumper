@@ -1,0 +1,79 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1018"/>
+      <stop offset="55%" stop-color="#0F1724"/>
+      <stop offset="100%" stop-color="#091520"/>
+    </linearGradient>
+    <radialGradient id="glowBlue" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 160) rotate(25) scale(340 220)">
+      <stop offset="0%" stop-color="#2AABEE" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#2AABEE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowMint" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1020 260) rotate(-15) scale(320 200)">
+      <stop offset="0%" stop-color="#00F5A0" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#00F5A0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accentLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2AABEE" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#2AABEE" stop-opacity="0.85"/>
+      <stop offset="70%" stop-color="#00F5A0" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#00F5A0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="iconCircle" x1="90" y1="68" x2="262" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34B7F1"/>
+      <stop offset="100%" stop-color="#1E88E5"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="0.8" stroke-opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glowBlue)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#glowMint)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" stroke="#263244" stroke-width="2"/>
+  <rect x="0" y="317" width="1200" height="3" fill="url(#accentLine)"/>
+
+  <!-- Decorative terminal pills top-right -->
+  <g opacity="0.75">
+    <rect x="935" y="32" width="225" height="34" rx="17" fill="#111927" stroke="#263449" stroke-width="1.2"/>
+    <circle cx="957" cy="49" r="5" fill="#00F5A0"/>
+    <text x="973" y="54" fill="#A5F3FC" font-family="Consolas, 'Courier New', monospace" font-size="13" font-weight="700">MTProto 2.0 · v2.0.0</text>
+  </g>
+
+  <!-- Main Icon -->
+  <g transform="translate(86, 68)">
+    <circle cx="92" cy="92" r="88" fill="url(#iconCircle)" stroke="#7DD3FC" stroke-opacity="0.45" stroke-width="2.5"/>
+    <path d="M136 50L44 88.5C38.6 90.8 38.8 98.5 44.3 100.4L69.5 109.1L123.5 70.5C125.6 69 127.9 71.7 126.1 73.5L83.2 114.6L81.4 139.2C84.4 139.2 85.8 137.8 87.5 136.1L101.6 122.4L126.7 140.9C131.5 143.6 135 142.2 136.2 136.4L151.1 59.5C152.6 52.3 145.6 46 136 50Z" fill="#FFFFFF"/>
+    <circle cx="144" cy="144" r="38" fill="#0F172A" stroke="#00F5A0" stroke-width="3.5"/>
+    <path d="M144 126V154M144 154L132 142M144 154L156 142" stroke="#00F5A0" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="310" y="128" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="56" font-weight="800" letter-spacing="-1">TGdumb</text>
+  <rect x="540" y="90" width="94" height="32" rx="8" fill="#2AABEE" fill-opacity="0.16" stroke="#2AABEE" stroke-opacity="0.6"/>
+  <text x="587" y="111" text-anchor="middle" fill="#38BDF8" font-family="Consolas, 'Courier New', monospace" font-size="16" font-weight="700">v2.0.0</text>
+
+  <text x="310" y="172" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="500">
+    Telegram Restricted Chat &amp; Media Dumper
+  </text>
+  <text x="310" y="206" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16">
+    Прямое извлечение переписки и всех типов медиа через MTProto в обход noforwards
+  </text>
+
+  <!-- Bottom feature chips -->
+  <g transform="translate(310, 232)">
+    <rect x="0" y="0" width="152" height="30" rx="8" fill="#131C2B" stroke="#273549"/>
+    <text x="76" y="20" text-anchor="middle" fill="#38BDF8" font-family="Consolas, 'Courier New', monospace" font-size="13">Direct MTProto</text>
+
+    <rect x="164" y="0" width="156" height="30" rx="8" fill="#131C2B" stroke="#273549"/>
+    <text x="242" y="20" text-anchor="middle" fill="#00F5A0" font-family="Consolas, 'Courier New', monospace" font-size="13">noforwards Bypass</text>
+
+    <rect x="332" y="0" width="150" height="30" rx="8" fill="#131C2B" stroke="#273549"/>
+    <text x="407" y="20" text-anchor="middle" fill="#C084FC" font-family="Consolas, 'Courier New', monospace" font-size="13">Spectre TUI</text>
+
+    <rect x="494" y="0" width="164" height="30" rx="8" fill="#131C2B" stroke="#273549"/>
+    <text x="576" y="20" text-anchor="middle" fill="#FBBF24" font-family="Consolas, 'Courier New', monospace" font-size="13">TgWsProxy Tunnel</text>
+  </g>
+</svg>
